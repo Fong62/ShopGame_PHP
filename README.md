@@ -6,7 +6,6 @@ Chào mừng bạn đến với **Shop Game**! Đây là một hệ thống webs
 ## Tính Năng Chính
 - **Hiển thị danh sách các danh mục game**: Trang chủ sẽ hiển thị các mục game mà website hiện có, cho phép người dùng xem và duyệt qua các lựa chọn khác nhau.  
 - **Đăng nhập và đăng ký**: Tạo tài khoản và đăng nhập và hệ thống.
-- **Tính năng nạp tiền**: Có thể nạp bằng thể cào và đợi admin duyệt thẻ hoặc nạp qua ngân hàng (hiện có VNPAY, Paypal là hoạt động dựa trên sandbox)
 - **Xem thông tin chi tiết của từng danh mục**: Khi người dùng xác định được danh mục game mà mình cần xem, nhấp vào khám phá sẽ hiển thị trong danh mục ấy có các tài khoản game với các cấp độ, nhân vật, trang bị.
 - **Xem thông tin chi tiết của từng tài khoản**: Khi người dùng vào danh mục và ưng ý với một tài khoản game nào đó, nhấp xem chi tiết để xem tài khoản một cách chi tiết hơn với nhiều hình ảnh về tài khoản đó.
 - **Mua tài khoản**: Khi đã ưng ý với tài khoản và muốn mua tài khoản đó ta nhấn mua để thực hiện giao dịch.
@@ -16,7 +15,6 @@ Chào mừng bạn đến với **Shop Game**! Đây là một hệ thống webs
 ## Công nghệ sử dụng
 - Trình biên dịch: VSCode
 - Ngôn ngữ: HTML, CSS, Javascript, PHP
-- Công cụ hỗ trợ: Xampp, Talwto, MailChimp, Paypal, VNPAY, Google Analytics 
 - Thư viện hỗ trợ: SweetAlert, Cute Toast, Bootstrap, Jquery, Lighbox
 
 ## Yêu cầu hệ thống
